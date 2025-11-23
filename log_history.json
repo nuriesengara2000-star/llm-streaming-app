@@ -1,0 +1,65 @@
+[
+    {
+        "id": "1763868909681",
+        "prompt": "паппа",
+        "start_time": "2025-11-23T09:35:09.681083",
+        "full_response": "Hello! I'm glad you're here. What can I do for you today?",
+        "char_count": 57,
+        "duration_sec": 13.676509618759155,
+        "status": "completed"
+    },
+    {
+        "id": "1763868931209",
+        "prompt": "hello how are u",
+        "start_time": "2025-11-23T09:35:31.209975",
+        "full_response": "Hello! It's a pleasure to meet you as well. How can I assist you today?",
+        "char_count": 71,
+        "duration_sec": 4.110419511795044,
+        "status": "completed"
+    },
+    {
+        "id": "1763868965750",
+        "prompt": "dsf",
+        "start_time": "2025-11-23T09:36:05.750670",
+        "full_response": "Sure, I can help with that. However, I need more context to be able to assist you properly. Could you please provide me with some information about the specific question you have or the problem you are facing? \n\nPlease be specific and provide details that will help me understand your request better.",
+        "char_count": 300,
+        "duration_sec": 5.832359075546265,
+        "status": "completed"
+    },
+    {
+        "id": "1763869098600",
+        "prompt": "Привет",
+        "start_time": "2025-11-23T09:38:18.600417",
+        "full_response": "Привет! \n\nКак вас зовут? 😊",
+        "char_count": 26,
+        "duration_sec": 3.9544239044189453,
+        "status": "completed"
+    },
+    {
+        "id": "1763869223508",
+        "prompt": "аавы",
+        "start_time": "2025-11-23T09:40:23.508580",
+        "full_response": "Я не могу выполнять выполнения ваших требования, потому что я не могу быть проципированным.",
+        "char_count": 91,
+        "duration_sec": 4.079364061355591,
+        "status": "completed"
+    },
+    {
+        "id": "1763869330137",
+        "prompt": "Hello",
+        "start_time": "2025-11-23T09:42:10.137941",
+        "full_response": "Hello! 👋  What can I do for you today? 😊",
+        "char_count": 40,
+        "duration_sec": 4.062791585922241,
+        "status": "completed"
+    },
+    {
+        "id": "1763869673099",
+        "prompt": "Hello",
+        "start_time": "2025-11-23T09:47:53.099402",
+        "full_response": "Hello! It's a pleasure to meet you as well. How may I assist you today?",
+        "char_count": 71,
+        "duration_sec": 13.479592323303223,
+        "status": "completed"
+    }
+]
